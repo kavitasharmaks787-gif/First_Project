@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 import streamlit as st
 load_dotenv()
 
-model=ChatGroq(model="llama-3.1-8b-instant")
+model=ChatGroq(model="llama-3.1-8b-instant",api_key=st.secrets["GROQ_API_KEY"])
 parser=StrOutputParser()
 st.title("FRENCH LANGUAGE ASSISTANT🤖")
 query=st.text_input("Enter Topic:")
